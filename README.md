@@ -1,4 +1,4 @@
-# 📱 Flutter Chatting App
+# **📱 Lets Commect** (Connect + Communicate)
 
 > **A Real-Time Flutter Chatting Application with Firebase**  
 
@@ -82,6 +82,7 @@ flutter run
 
 **Sabbas Ahmad**  
 **Syed Wasif Ali Shah**
-BSCS Student, Air University Islamabad  
+
+BSCS Students, Air University Islamabad  
 
 ---
