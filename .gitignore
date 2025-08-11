@@ -1,0 +1,25 @@
+# Flutter & Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+
+# Firebase & Env
+google-services.json
+.env
+
+# Build
+build/
+
+# IDE & Misc
+.vscode/
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
